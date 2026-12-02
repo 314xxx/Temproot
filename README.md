@@ -1,6 +1,6 @@
 # TempRoot - HyperOS 一键临时 Root 应用
 
-一个基于 KernelSU late-load 注入的 Android 应用，内置 ADB 无线自配对（无需 Shizuku），一键获取临时 Root 权限。界面采用 Miuix / HyperOS 风格设计。
+此版本无法使用！！！后续可能不会维护！！！一个基于 KernelSU late-load 注入的 Android 应用，内置 ADB 无线自配对（无需 Shizuku），一键获取临时 Root 权限。界面采用 Miuix / HyperOS 风格设计。
 
 ## 功能特性
 
